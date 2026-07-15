@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f5f7;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+th {
+  background: #1976d2;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+}
+
+.actions {
+  margin-top: 20px;
+}
+
+.add {
+  background: #2e7d32;
+  color: white;
+}
+
+.calculate {
+  background: #1565c0;
+  color: white;
+  margin-left: 10px;
+}
+
+.remove {
+  background: #d32f2f;
+  color: white;
+}
+
+.info {
+  margin-top: 25px;
+  font-size: 18px;
+}
+
+#result-table {
+  display: none;
+}
+
+tfoot td {
+  font-weight: bold;
+}
